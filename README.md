@@ -4,7 +4,7 @@
 
 **[下载正式 Android APK](https://github.com/Aigooz/ai-rankboard/releases/latest/download/app-release.apk)** · [版本说明](https://github.com/Aigooz/ai-rankboard/releases/latest) · [项目源码](https://github.com/Aigooz/ai-rankboard) · [网页版](https://aigooz.github.io/ai-rankboard/)
 
-当前 Android 版本：**0.20.34**（versionCode 84），Android 8.0+，包名 `com.ai.rankboard`。
+当前 Android 版本：**0.20.35**（versionCode 85），Android 8.0+，包名 `com.ai.rankboard`。
 
 ## 备用下载与文件说明
 
@@ -12,7 +12,7 @@
 - [app-update.json](https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-update.json)：应用版本、下载地址、SHA-256、文件大小及版本说明；保留旧客户端兼容字段。
 - `leaderboards.json` / `.sha256`：历史兼容快照。**当前榜单数据以主仓库的 [leaderboards.json](https://raw.githubusercontent.com/Aigooz/ai-rankboard/main/leaderboards.json) 为准**，不要用本仓库历史文件判断数据新鲜度。
 
-0.20.34 回归纯 AI 模型排行，移除手机、芯片、设备目录与新品雷达。首页和模型详情展示可追溯发布日期；Qwen4 Max 当前显示 `2026-11-16`，来源为 ModelSage。没有明确证据的日期会显示“发布日期待核实”。
+0.20.35 保持纯 AI 模型排行，移除手机、芯片、设备目录与新品雷达。首页和模型详情展示可追溯发布日期；Qwen4 Max 当前显示 `2026-11-16`，来源为 ModelSage。没有明确证据的日期会显示“发布日期待核实”。本版还将 Android 本地快照索引改为按榜单懒加载，修复首页冷启动卡顿。
 
 新版 Android 已内置官方更新地址，不需要用户手动填写。系统通知和后台检查受 Android 权限、省电及网络限制，不是实时服务器推送。
 
