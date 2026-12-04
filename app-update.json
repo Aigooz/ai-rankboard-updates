@@ -1,14 +1,14 @@
 {
-  "versionCode": 86,
-  "versionName": "0.20.36",
+  "versionCode": 21000,
+  "versionName": "0.21.0",
   "apkUrl": "https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
   "mirrorUrls": [
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "659ee60001f8121d7eeae7ab9ce44b4fc56ed9a6e44c61b30f38b48cc4ceeaaa",
-  "sizeBytes": 2138310,
-  "notes": "Android 视觉体系完成重做：移除旧米白背景、墨绿大色块与荧光绿分数，改为冷灰背景、石墨正文、钴蓝主操作和克制的暖琥珀强调。桌面图标、单色图标、Android 12 启动页和深色启动背景同步换新，冷启动不再出现旧墨绿色标。亮色、暗色、默认宽度与 320dp 窄屏实机验收通过；首页 116 条榜单结果、TOP 3 与发布日期正常显示。沿用原发布签名。",
+  "sha256": "68f7248065c5ef42b908da1611a4f99b1a03accde949dcd6068200fec9cf8e97",
+  "sizeBytes": 2254446,
+  "notes": "严格 SemVer 版本治理：源码常量统一为 0.21.0 / 21000，并由公式校验 versionCode，不再沿用版本号与构建号。真实榜单扩展至 47 张、13 个来源，接入 BenchLM 分类榜与 BenchLeader；重做完整模型详情档案、榜单来源覆盖和排名样本，修复日期“发布”前缀、筛选与选框溢出、窄屏按键错位。沿用原发布签名。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
   "iosNotes": "iOS 源码版本为 v0.20.30/80，同步独立趋势页、GPT6.2 搜索及 LiveBench 2.0 数据。GitHub macOS runner 容量不足导致首次任务未执行，已重试，尚未验证构建；产物仍未签名，不是可直接安装的 iOS 正式版。",
