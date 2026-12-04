@@ -1,14 +1,14 @@
 {
-  "versionCode": 85,
-  "versionName": "0.20.35",
+  "versionCode": 86,
+  "versionName": "0.20.36",
   "apkUrl": "https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
   "mirrorUrls": [
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "104180f8a78efca99188c771a08c0f128ade171e916ba1ae1dec53c7a711f620",
-  "sizeBytes": 2136986,
-  "notes": "应用保持纯 AI 模型排行与可追溯发布日期，移除手机、芯片、设备目录与新品雷达，旧设备地址安全回落到模型榜单。首页 TOP 3、完整榜单、最近发布、模型详情和同榜对比显示来源明确的发布日期；缺失时明确显示“发布日期待核实”，不拿抓取时间冒充。Qwen4 Max 与 Qwen4-Max（xHigh）均展示 2026-11-16，并保留 ModelSage 来源。本版修复 Android 冷启动卡顿：本地快照按榜单懒加载，首页只构建当前榜索引，模型选择器搜索索引独立按需建立。沿用原发布签名。",
+  "sha256": "659ee60001f8121d7eeae7ab9ce44b4fc56ed9a6e44c61b30f38b48cc4ceeaaa",
+  "sizeBytes": 2138310,
+  "notes": "Android 视觉体系完成重做：移除旧米白背景、墨绿大色块与荧光绿分数，改为冷灰背景、石墨正文、钴蓝主操作和克制的暖琥珀强调。桌面图标、单色图标、Android 12 启动页和深色启动背景同步换新，冷启动不再出现旧墨绿色标。亮色、暗色、默认宽度与 320dp 窄屏实机验收通过；首页 116 条榜单结果、TOP 3 与发布日期正常显示。沿用原发布签名。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
   "iosNotes": "iOS 源码版本为 v0.20.30/80，同步独立趋势页、GPT6.2 搜索及 LiveBench 2.0 数据。GitHub macOS runner 容量不足导致首次任务未执行，已重试，尚未验证构建；产物仍未签名，不是可直接安装的 iOS 正式版。",
