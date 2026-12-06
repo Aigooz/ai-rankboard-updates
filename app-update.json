@@ -6,8 +6,8 @@
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "c3efb20180f91c08f2ff87f2473eac3e026d84405b8a36d73bb5ec4c3913d58e",
-  "sizeBytes": 2270830,
+  "sha256": "9412aeb7a3028401eb13529b7c756e288117bd1187f1ae3dc86a804ea49dffb7",
+  "sizeBytes": 2288918,
   "notes": "Android 安全加固：更新与快照下载启用 HTTPS/逐跳重定向校验、响应大小上限、严格快照结构校验、Room 事务与缓存一致性；修复图表空数据、异步竞态、收藏取消和分页失效，补齐语义色、Canvas 语义、滚动与系统栏同步。严格 SemVer 版本为 0.23.0 / 23000，沿用原发布签名。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
