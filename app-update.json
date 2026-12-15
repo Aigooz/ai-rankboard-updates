@@ -1,14 +1,14 @@
 {
-  "versionCode": 23000,
-  "versionName": "0.23.0",
+  "versionCode": 24000,
+  "versionName": "0.24.0",
   "apkUrl": "https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
   "mirrorUrls": [
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "9412aeb7a3028401eb13529b7c756e288117bd1187f1ae3dc86a804ea49dffb7",
-  "sizeBytes": 2288918,
-  "notes": "Android 安全加固：更新与快照下载启用 HTTPS/逐跳重定向校验、响应大小上限、严格快照结构校验、Room 事务与缓存一致性；修复图表空数据、异步竞态、收藏取消和分页失效，补齐语义色、Canvas 语义、滚动与系统栏同步。严格 SemVer 版本为 0.23.0 / 23000，沿用原发布签名。",
+  "sha256": "532a7837f1e8c470a588589356983f17877a139ef7b12a7c355d59dc2a75a4e1",
+  "sizeBytes": 2523656,
+  "notes": "优化榜单、纪年与选型界面。新增模型发布纪年、榜单直达对比和选型预算筛选。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
   "iosNotes": "iOS 源码版本为 v0.20.30/80，同步独立趋势页、GPT6.2 搜索及 LiveBench 2.0 数据。GitHub macOS runner 容量不足导致首次任务未执行，已重试，尚未验证构建；产物仍未签名，不是可直接安装的 iOS 正式版。",
