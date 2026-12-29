@@ -6,8 +6,8 @@
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "138faaecfa004e76f04b21d16a0b58abc89918cf5f80fb516236a4aeb2abce87",
-  "sizeBytes": 2589192,
+  "sha256": "348f99a9631843fd334f3560ead8f8386e2fe6083d9d80a94bfe33887d801fc7",
+  "sizeBytes": 2608456,
   "notes": "Android 界面完成视觉改造：石墨底色搭配单一靛蓝强调色，评分改为单色强度条；首页榜单常驻并移除重复概览面板；界面文案统一为中文。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
