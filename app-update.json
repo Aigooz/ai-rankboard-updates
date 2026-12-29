@@ -1,14 +1,14 @@
 {
-  "versionCode": 24002,
-  "versionName": "0.24.2",
+  "versionCode": 24003,
+  "versionName": "0.24.3",
   "apkUrl": "https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
   "mirrorUrls": [
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "3ef82e4b8ce8113b9085fb4e80cb49878f8e7167c7d2e98543f971700fa874ff",
+  "sha256": "da9da085d81ceb612b3bc0a8e46f985cbcf6d3c995cbc8f8894d8ec32c2a62b9",
   "sizeBytes": 2608456,
-  "notes": "与 0.24.1 内容一致；将版本号推进到 0.24.2，使已安装 0.24.1 测试包的设备可通过应用内更新收到正式版。",
+  "notes": "模型总览移除右侧浮动年份条；首页榜单默认加载全部模型、取消继续加载；分数改为红→琥珀→绿渐变。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
   "iosNotes": "iOS 源码版本为 v0.20.30/80，同步独立趋势页、GPT6.2 搜索及 LiveBench 2.0 数据。GitHub macOS runner 容量不足导致首次任务未执行，已重试，尚未验证构建；产物仍未签名，不是可直接安装的 iOS 正式版。",
