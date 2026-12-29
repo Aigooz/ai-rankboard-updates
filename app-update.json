@@ -1,14 +1,14 @@
 {
-  "versionCode": 24001,
-  "versionName": "0.24.1",
+  "versionCode": 24002,
+  "versionName": "0.24.2",
   "apkUrl": "https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
   "mirrorUrls": [
     "https://ghfast.top/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-release.apk"
   ],
-  "sha256": "348f99a9631843fd334f3560ead8f8386e2fe6083d9d80a94bfe33887d801fc7",
+  "sha256": "3ef82e4b8ce8113b9085fb4e80cb49878f8e7167c7d2e98543f971700fa874ff",
   "sizeBytes": 2608456,
-  "notes": "Android 界面完成视觉改造：石墨底色搭配单一靛蓝强调色，评分改为单色强度条；首页榜单常驻并移除重复概览面板；界面文案统一为中文。",
+  "notes": "与 0.24.1 内容一致；将版本号推进到 0.24.2，使已安装 0.24.1 测试包的设备可通过应用内更新收到正式版。",
   "iosVersionCode": 80,
   "iosVersionName": "0.20.30",
   "iosNotes": "iOS 源码版本为 v0.20.30/80，同步独立趋势页、GPT6.2 搜索及 LiveBench 2.0 数据。GitHub macOS runner 容量不足导致首次任务未执行，已重试，尚未验证构建；产物仍未签名，不是可直接安装的 iOS 正式版。",
