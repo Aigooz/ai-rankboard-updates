@@ -4,7 +4,7 @@
 
 **[下载正式 Android APK](https://github.com/Aigooz/ai-rankboard/releases/latest/download/app-release.apk)** · [版本说明](https://github.com/Aigooz/ai-rankboard/releases/latest) · [项目源码](https://github.com/Aigooz/ai-rankboard) · [网页版](https://aigooz.github.io/ai-rankboard/)
 
-当前 Android 版本：**0.23.0**（versionCode 23000），Android 8.0+，包名 `com.ai.rankboard`。
+当前 Android 版本：**0.24.4**（versionCode 24004），Android 8.0+，包名 `com.ai.rankboard`。
 
 ## 备用下载与文件说明
 
@@ -12,7 +12,7 @@
 - [app-update.json](https://raw.githubusercontent.com/Aigooz/ai-rankboard-updates/main/app-update.json)：应用版本、下载地址、SHA-256、文件大小及版本说明；保留旧客户端兼容字段。
 - `leaderboards.json` / `.sha256`：历史兼容快照。**当前榜单数据以主仓库的 [leaderboards.json](https://raw.githubusercontent.com/Aigooz/ai-rankboard/main/leaderboards.json) 为准**，不要用本仓库历史文件判断数据新鲜度。
 
-0.23.0 加固更新与快照下载安全，加入 HTTPS/逐跳重定向校验、响应大小限制、严格快照结构校验、Room 事务和缓存一致性修复；同时修复图表空数据、异步竞态、收藏取消和分页失效，改进语义色、Canvas 语义、滚动与系统栏同步。
+0.24.4 优化启动性能：快照解析移出主线程、首屏即时显示、历史数据按需加载，冷启动解析约快 25–30%；模型总览搜索防抖、统计并发、移除冗余日期卡并优化筛选控件。
 
 新版 Android 已内置官方更新地址，不需要用户手动填写。系统通知和后台检查受 Android 权限、省电及网络限制，不是实时服务器推送。
 
